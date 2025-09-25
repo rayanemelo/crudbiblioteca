@@ -1,0 +1,71 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenv / venv
+venv/
+ENV/
+env/
+.venv/
+
+# --- Django ---
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+db.sqlite3-journal
+*.mo
+
+# Arquivos de migração (se não quiser versionar os binários gerados)
+*/migrations/__pycache__/
+*/migrations/*.pyc
+# (normalmente você mantém os .py de migração, só ignora cache/compilados)
+
+# Media & static gerados
+/media/
+staticfiles/
+static/
+
+# Arquivos de cache do Django
+*.cache
+*.py,cover
+
+# --- VSCode / IDEs ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Pip / Poetry ---
+pip-log.txt
+pip-delete-this-directory.txt
+poetry.lock
+Pipfile.lock
+
+# --- Testes / Coverage ---
+.coverage
+htmlcov/
+.tox/
+.junit/
+.pytest_cache/
+.coverage.*
+.cache/
+
+# --- Docker ---
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+
+# --- Env ---
+*.env
+.env.*
+.envrc
